@@ -1,0 +1,1 @@
+package com.pricewise.pricewise_backend.model;
